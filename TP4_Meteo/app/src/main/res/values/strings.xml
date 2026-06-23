@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TP4 Météo</string>
+    <string name="hint_ville">Nom de la ville…</string>
+    <string name="btn_rechercher">Rechercher</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TP1 Navigation</string>
+    <string name="splash_text">Loading…</string>
+    <string name="main_title">Main Activity</string>
+    <string name="go_to_first">Go to First Activity</string>
+    <string name="go_to_second">Go to Second Activity</string>
+    <string name="first_activity_title">First Activity</string>
+    <string name="first_activity_message">Welcome to the First Activity!</string>
+    <string name="second_activity_title">Second Activity</string>
+    <string name="second_activity_message">Welcome to the Second Activity!</string>
+    <string name="back">Back</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textSize="20sp" android:textStyle="bold"
+            android:textColor="@color/colorPrimary" android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- onClick / onLongClick -->
+        <TextView style="@style/TitreSection" android:text="1 &amp; 2 — onClick / onLongClick"/>
+        <Button android:id="@+id/btn_click"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Cliquer (clic long aussi !)"
+            android:backgroundTint="@color/colorPrimary" android:layout_marginBottom="12dp"/>
+
+        <!-- TextChange -->
+        <TextView style="@style/TitreSection" android:text="3 — TextChange"/>
+        <EditText android:id="@+id/edit_text"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Tapez quelque chose…" android:inputType="text"
+            android:background="@drawable/bg_input" android:padding="10dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Spinner -->
+        <TextView style="@style/TitreSection" android:text="4 — OnItemSelected (Spinner)"/>
+        <Spinner android:id="@+id/spinner"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Swipe + Touch -->
+        <TextView style="@style/TitreSection" android:text="5 — Swipe gauche/droite + OnTouch"/>
+        <LinearLayout android:id="@+id/zone_geste"
+            android:layout_width="match_parent" android:layout_height="90dp"
+            android:gravity="center" android:background="#795548" android:layout_marginBottom="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="← Glissez ici →" android:textColor="#FFFFFF" android:textSize="16sp"/>
+        </LinearLayout>
+
+        <!-- Context Menu -->
+        <TextView style="@style/TitreSection" android:text="6 — Context Menu (appui long)"/>
+        <TextView android:id="@+id/tv_context_menu"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Appui long → menu contextuel" android:textColor="#FFFFFF"
+            android:background="@color/colorAccent" android:padding="14dp"
+            android:gravity="center" android:layout_marginBottom="12dp"/>
+
+        <!-- DatePicker -->
+        <TextView style="@style/TitreSection" android:text="7 — DatePickerDialog"/>
+        <Button android:id="@+id/btn_date"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Choisir une date"
+            android:backgroundTint="@color/colorAccent" android:layout_marginBottom="6dp"/>
+        <TextView android:id="@+id/tv_date"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Aucune date choisie" android:textColor="@color/colorPrimary"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Journal -->
+        <TextView style="@style/TitreSection" android:text="Journal des événements"/>
+        <TextView android:id="@+id/tv_log"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/log_initial" android:textSize="13sp"
+            android:background="#EEEEEE" android:padding="10dp" android:fontFamily="monospace"/>
+
+    </LinearLayout>
+</ScrollView>

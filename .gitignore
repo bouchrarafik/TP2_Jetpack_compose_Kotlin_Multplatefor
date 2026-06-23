@@ -1,0 +1,67 @@
+# =========================
+# Android / Android Studio
+# =========================
+
+*.iml
+.gradle/
+.idea/
+local.properties
+
+# Build folders
+build/
+*/build/
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Android Studio files
+captures/
+output.json
+
+# Log files
+*.log
+
+# =========================
+# Gradle
+# =========================
+
+gradle-app.setting
+
+# Wrapper (on garde le wrapper)
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# APK / AAB
+# =========================
+
+*.apk
+*.aab
+
+# =========================
+# Crashlytics / Firebase
+# =========================
+
+google-services.json
+
+# =========================
+# Kotlin / Java
+# =========================
+
+*.class
+*.jar
+
+# =========================
+# IntelliJ / Android Studio caches
+# =========================
+
+*.iws
+out/

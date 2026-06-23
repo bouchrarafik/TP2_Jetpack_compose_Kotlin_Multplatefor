@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TP1 التنقل</string>
+    <string name="splash_text">جاري التحميل…</string>
+    <string name="main_title">النشاط الرئيسي</string>
+    <string name="go_to_first">انتقل إلى النشاط الأول</string>
+    <string name="go_to_second">انتقل إلى النشاط الثاني</string>
+    <string name="first_activity_title">النشاط الأول</string>
+    <string name="first_activity_message">مرحبًا بك في النشاط الأول!</string>
+    <string name="second_activity_title">النشاط الثاني</string>
+    <string name="second_activity_message">مرحبًا بك في النشاط الثاني!</string>
+    <string name="back">رجوع</string>
+</resources>
